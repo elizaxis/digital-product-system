@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Funnel Builder for Small Business 2025 — The System</title>
+  <meta name="description" content="You built something real. Strangers still aren't buying. Here's the 3-step system that fixes the order — before more tools, more courses, more noise." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Stop Looking for Tools. Fix the Order." />
+  <meta property="og:description" content="Most founders build first. Then go looking for customers. That order is the problem. Here's how to fix it." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─── RESET & BASE ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #0a0a0a;
+      --paper: #f5f2ed;
+      --mid: #2a2a2a;
+      --max: 740px;
+      --font-body: 'Satoshi', 'Helvetica Neue', sans-serif;
+      --font-sans: 'Satoshi', 'Helvetica Neue', sans-serif;
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-h1: 'Satoshi', sans-serif;
+      --font-h2: 'Cormorant Garamond', Georgia, serif;
+      --font-h3: 'Satoshi', sans-serif;
+    }
+
+    html { font-size: 18px; scroll-behavior: smooth; }
+
+    body {
+      background: #0a0a0a;
+      color: #c8c5c0;
+      font-family: var(--font-body);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ─── GRAIN TEXTURE OVERLAY ─── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.055;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+      background-size: 256px 256px;
+    }
+
+    /* ─── LAYOUT ─── */
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section { padding: 5rem 0; }
+
+    /* ─── TYPOGRAPHY ─── */
+    h1 {
+      font-family: var(--font-h1);
+      font-size: clamp(2.2rem, 5.5vw, 3.4rem);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: #f5f2ed;
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-family: var(--font-h2);
+      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      text-transform: none;
+      color: #f5f2ed;
+      margin-bottom: 1.5rem;
+    }
+
+    h3 {
+      font-family: var(--font-h3);
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #f5f2ed;
+      margin-bottom: 1rem;
+    }
+
+    p { margin-bottom: 1.1rem; }
+    p:last-child { margin-bottom: 0; }
+
+    em {
+      font-style: italic;
+      font-family: var(--font-serif);
+    }
+
+    .serif-word {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-style: italic;
+      font-size: 1.15em;
+      letter-spacing: 0.01em;
+    }
+
+    strong { font-weight: 700; }
+
+    /* ─── SCENE WRAP — atmospheric image container ─── */
+    .scene-wrap {
+      position: relative;
+      width: 100vw;
+      margin-left: calc(-50vw + 50%);
+      overflow: hidden;
+    }
+
+    .scene-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        to bottom,
+        #0a0a0a 0%,
+        transparent 22%,
+        transparent 78%,
+        #0a0a0a 100%
+      );
+      z-index: 1;
+    }
+
+    .scene-wrap .comic-panel {
+      opacity: 0.85;
+      border: none;
+    }
+
+    /* ─── HERO ─── */
+    .hero { padding: 0; }
+
+    .hero__comic {
+      width: 100%;
+      background: #0a0a0a;
+    }
+
+    .hero__text {
+      padding: 3.5rem 1.5rem 4rem;
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .hero__sub {
+      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+      font-family: var(--font-body);
+      color: #c8c5c0;
+      line-height: 1.5;
+      max-width: 560px;
+    }
+
+    .scroll-cta { margin-top: 2rem; }
+
+    /* ─── COMIC PANELS ─── */
+    .comic-panel {
+      width: 100%;
+      border: none;
+      background: #0a0a0a;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .comic-panel--tall { aspect-ratio: 9 / 16; max-height: 600px; }
+    .comic-panel--wide { aspect-ratio: 16 / 7; }
+    .comic-panel--split { aspect-ratio: 16 / 9; }
+    .comic-panel--square { aspect-ratio: 4 / 3; }
+
+    .comic-panel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(1) contrast(1.1);
+    }
+
+    /* ─── PRODUCT LOGOS ─── */
+    .product-logo {
+      display: block;
+      max-width: 200px;
+      height: auto;
+      margin: 0 auto 2rem;
+      opacity: 0.75;
+    }
+
+    #step1 .product-logo { filter: brightness(3); }
+    #step2 .product-logo { filter: none; }
+    #step3 .product-logo { filter: invert(1); opacity: 0.8; }
+
+    .author__mark {
+      display: block;
+      max-width: 80px;
+      height: auto;
+      margin: 0 auto 1.75rem;
+    }
+
+    /* ─── SOCIAL PROOF ─── */
+    .social-proof blockquote {
+      border-left: 3px solid rgba(245,242,237,0.2);
+      padding: 0.5rem 0 0.5rem 1.25rem;
+      margin: 1.25rem 0;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: rgba(245,242,237,0.7);
+      font-family: var(--font-serif);
+    }
+
+    /* ─── STORY SECTION ─── */
+    .story__comic { margin-bottom: 3rem; }
+
+    /* ─── STACK / STEPS ─── */
+    .stack__opener { margin-bottom: 4rem; }
+
+    .step {
+      padding: 0;
+      margin-bottom: 5rem;
+      position: relative;
+    }
+
+    .step__number {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 900;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(245,242,237,0.35);
+      margin-bottom: 0.75rem;
+    }
+
+    .step h3 {
+      color: #f5f2ed;
+      margin-bottom: 1.25rem;
+    }
+
+    .step p { color: rgba(245,242,237,0.8); }
+
+    .step__who {
+      margin-top: 1.25rem;
+      padding: 0;
+    }
+
+    .step__who-label {
+      font-family: var(--font-sans);
+      font-size: 0.7rem;
+      font-weight: 900;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(245,242,237,0.35);
+      margin-bottom: 0.5rem;
+    }
+
+    .step__who p {
+      font-size: 0.9rem;
+      color: rgba(245,242,237,0.6);
+      margin: 0;
+    }
+
+    .step__comic {
+      margin: 2.5rem 0;
+    }
+
+    /* ─── CTA BUTTONS ─── */
+    .cta-wrap { margin-top: 1.75rem; }
+
+    .btn {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-weight: 900;
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 1rem 2rem;
+      border: 3px solid var(--paper);
+      color: var(--ink);
+      background: var(--paper);
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .btn:hover {
+      background: transparent;
+      color: var(--paper);
+    }
+
+    .btn::after { content: ' →'; }
+
+    .btn--ghost {
+      border: 1px solid rgba(245,242,237,0.3);
+      background: transparent;
+      color: rgba(245,242,237,0.6);
+      font-size: 0.85rem;
+      padding: 0.75rem 1.5rem;
+    }
+
+    .btn--ghost:hover {
+      border-color: rgba(245,242,237,0.7);
+      color: #f5f2ed;
+      background: transparent;
+    }
+
+    .btn--ghost::after { content: none; }
+
+    /* ─── TRANSITION BEAT ─── */
+    .transition-beat p { color: rgba(245,242,237,0.8); }
+
+    .transition-beat p:first-child {
+      font-family: var(--font-sans);
+      font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #f5f2ed;
+    }
+
+    /* ─── PULL QUOTE ─── */
+    .pull-quote {
+      border-left: 3px solid rgba(245,242,237,0.25);
+      padding: 1rem 1.5rem;
+      margin: 2rem 0;
+      font-size: 1.05rem;
+      font-style: italic;
+      background: rgba(245,242,237,0.04);
+      color: rgba(245,242,237,0.8);
+    }
+
+    /* ─── FAQ SECTION ─── */
+    .faq__list { list-style: none; }
+
+    .faq__item {
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .faq__item:last-child { border-bottom: 1px solid rgba(255,255,255,0.1); }
+
+    .faq__q {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: #f5f2ed;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.75rem 0;
+      margin-bottom: 0;
+      user-select: none;
+    }
+
+    .faq__q::after {
+      content: '+';
+      font-size: 1.4rem;
+      font-weight: 300;
+      line-height: 1;
+      flex-shrink: 0;
+      color: rgba(245,242,237,0.4);
+      transition: transform 0.25s ease, color 0.2s;
+    }
+
+    .faq__item.is-open .faq__q::after {
+      transform: rotate(45deg);
+      color: rgba(245,242,237,0.8);
+    }
+
+    .faq__a {
+      font-size: 0.95rem;
+      color: rgba(200,197,192,0.85);
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding-bottom 0.25s ease;
+      padding-bottom: 0;
+    }
+
+    .faq__item.is-open .faq__a {
+      max-height: 600px;
+      padding-bottom: 1.75rem;
+    }
+
+    /* ─── AUTHOR BLOCK ─── */
+    .author { padding: 5rem 0; }
+
+    .author__inner {
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .author__avatar {
+      flex-shrink: 0;
+      width: 100px;
+      height: 100px;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .author__name {
+      font-family: var(--font-sans);
+      font-weight: 900;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #f5f2ed;
+      margin-bottom: 0.35rem;
+    }
+
+    .author__bio { font-size: 0.95rem; color: #c8c5c0; }
+
+    .author__updated {
+      margin-top: 0.75rem;
+      font-size: 0.8rem;
+      font-family: var(--font-sans);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(200,197,192,0.4);
+    }
+
+    .author__cta {
+      text-align: center;
+      margin-top: 2.5rem;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      padding: 2.5rem 0;
+      background: #0a0a0a;
+      color: rgba(245,242,237,0.35);
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    footer .wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .footer__disclaimer { font-size: 0.8rem; line-height: 1.6; }
+
+    .footer__links {
+      display: flex;
+      gap: 1.5rem;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .footer__links a {
+      color: rgba(245,242,237,0.35);
+      text-decoration: none;
+    }
+
+    .footer__links a:hover { color: var(--paper); }
+
+    /* ─── RULE DIVIDER ─── */
+    .rule {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin: 2.5rem 0;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 540px) {
+      html { font-size: 16px; }
+      h1 { letter-spacing: -0.02em; }
+      section { padding: 3.5rem 0; }
+      .author__inner { flex-direction: column; }
+      .author__avatar { width: 80px; height: 80px; }
+      .step { padding: 0; }
+      .step__comic { margin: 2rem 0; }
+      .scene-wrap { overflow-x: hidden; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════ -->
+<div class="hero">
+
+  <!-- COMIC SCENE 1: The Vortex -->
+  <div class="hero__comic scene-wrap">
+    <div class="comic-panel comic-panel--wide" id="scene1">
+      <img src="scene1.png" alt="Scene 1 — The Vortex" />
+    </div>
+  </div>
+
+  <div class="hero__text">
+    <h1>Stop Looking for <span class="serif-word">Tools.</span><br/>Fix the <span class="serif-word">Order.</span></h1>
+    <p class="hero__sub">You built something real. People aren't buying it. That's not a product problem.</p>
+    <div class="scroll-cta">
+      <a href="#products" class="btn btn--ghost">Scroll to See</a>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- ═══════════════════════════════════════════
+     SOCIAL PROOF
+══════════════════════════════════════════════ -->
+<section class="social-proof">
+  <div class="wrap">
+    <p><strong>Founders say it every day.</strong></p>
+
+    <blockquote>"Six months of building. One hundred users. Zero revenue."</blockquote>
+    <blockquote>"I hit a hundred users in less than a week. Not a single paid one."</blockquote>
+    <blockquote>"People don't pay for useful. Distribution will make you bleed."</blockquote>
+
+    <p>This is not bad luck.</p>
+    <p>It is not a bad product either.</p>
+    <p>It is a sequence problem.</p>
+    <p>Most founders build something. Then go looking for someone to sell it to.</p>
+    <p>That order is the problem.</p>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     STORY
+══════════════════════════════════════════════ -->
+<section class="story">
+  <div class="wrap">
+
+    <!-- COMIC SCENE 2: The Split Panel -->
+    <div class="scene-wrap story__comic">
+      <div class="comic-panel comic-panel--split" id="scene2">
+        <img src="scene2.png" alt="Scene 2 — The Split Panel" />
+      </div>
+    </div>
+
+    <p>There is a figure a lot of founders know.</p>
+    <p>No name. No face. Just someone moving fast — always moving fast.</p>
+    <p>One thing. Then another. Then another.</p>
+    <p>Crypto. Print on demand. Affiliate links. Each one looked like the answer. Each one stopped making sense in three weeks.</p>
+    <p>The tools kept piling up.</p>
+    <p>Thirty-six Notion documents. Fourteen courses bought and never finished. A YouTube history that could teach a masterclass — in procrastination disguised as research.</p>
+    <p>One day the figure found a platform called ClickFunnels. Fourteen-day trial. Account open.</p>
+    <p>Closed it in four minutes.</p>
+    <p><em>Too much. Already too full.</em></p>
+    <p>One year passed.</p>
+    <p>The figure came back. Same platform. Same dashboard.</p>
+    <p>But something had changed — not the software. The person using it.</p>
+    <p>They had stopped trying to do everything at once. They picked one system. Three steps. In order.</p>
+    <p>Things started moving.</p>
+    <p>This page is those three steps.</p>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     TRANSITION BEAT
+══════════════════════════════════════════════ -->
+<section class="transition-beat">
+  <div class="wrap">
+    <p>Here is the part nobody talks about.</p>
+    <p>Marketing tools are not built for people just starting out. They are too complex. Too much jargon. Not made for one person with one product trying to get ten customers.</p>
+    <p>And it gets worse.</p>
+    <p>Most founders who try to figure this out end up in research mode — bookmarking, watching, buying courses, collecting advice that pulls them in a hundred directions at once.</p>
+    <p>That is not building. That is staying stuck while feeling busy.</p>
+    <p>The figure in black learned this the hard way.</p>
+    <p>You do not need more tools.</p>
+    <p>You need the right three. In the right order.</p>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     THE STACK
+══════════════════════════════════════════════ -->
+<section class="stack" id="products">
+  <div class="wrap">
+
+    <div class="stack__opener">
+      <h2>Three Steps. In Order. That Is All.</h2>
+
+      <!-- COMIC SCENE 3: The Staircase -->
+      <div class="scene-wrap">
+        <div class="comic-panel comic-panel--wide" id="scene3">
+          <img src="scene3.png" alt="Scene 3 — The Staircase" />
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="step" id="step1">
+      <div class="step__number">Step 1 — Learn the Game</div>
+      <img src="logo-ofa.svg" alt="One Funnel Away" class="product-logo" />
+      <h3>One Funnel Away Challenge — Understand It Before You Build Anything</h3>
+
+      <p>The One Funnel Away Challenge is a 30-day training. Each day has one mission. Each mission builds one part of a real funnel. By the end, you understand <em>why</em> it works — not just how to click the buttons.</p>
+      <p>Most founders skip this step and go straight to software.</p>
+      <p>Then they spend two months with a half-built page and zero conversions. Then they quit and say the platform did not work.</p>
+      <p>The platform was fine. The foundation was missing.</p>
+
+      <div class="pull-quote">
+        "The product sells itself" is stage one of grief. Acceptance — that distribution is actually the job — comes later. This challenge gets you to acceptance in thirty days instead of two years.
+      </div>
+
+      <div class="step__who">
+        <div class="step__who-label">Who needs this</div>
+        <p>Anyone who has built something and still has no system for selling it online. Anyone who ran ads without a funnel and got nothing back. Anyone who has launched and heard silence.</p>
+      </div>
+
+      <div class="cta-wrap">
+        <a href="https://www.onefunnelaway.com/?aff=871a18d46078df01aea18864cf9bbd99f05c7670f95fab2878f995c8c56f5ec6" class="btn">Start the 30-Day Challenge</a>
+      </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step" id="step2">
+      <div class="step__number">Step 2 — Build the System</div>
+      <img src="clickfunnels-logo.svg" alt="ClickFunnels" class="product-logo" />
+      <h3>ClickFunnels — The Infrastructure Layer Most Small Businesses Are Missing</h3>
+
+      <!-- COMIC SCENE 4: The Warehouse -->
+      <div class="step__comic scene-wrap">
+        <div class="comic-panel comic-panel--wide" id="scene4">
+          <img src="scene4.png" alt="Scene 4 — The Warehouse" />
+        </div>
+      </div>
+
+      <p>ClickFunnels is one platform that replaces four or five separate tools. Landing pages. Email sequences. Checkout. Upsells. Membership areas. All in one place.</p>
+      <p>The figure in black dismissed it once.</p>
+      <p>That was a mistake.</p>
+      <p>Not because ClickFunnels told a convincing story. Because every person actually generating consistent revenue online was using either ClickFunnels or something trying to beat it. The market had already voted.</p>
+      <p>Here is the real talk for small businesses: your product is good. Your customers know it. But a stranger on the internet does not. They need a system that earns their trust, shows them the offer, and makes buying feel easy. That system does not exist yet for most small businesses.</p>
+      <p>This is the platform that builds it.</p>
+
+      <div class="pull-quote">
+        <strong style="color:rgba(245,242,237,0.9);">Compared to AI funnel tools in 2025:</strong><br/>
+        AI tools can write copy suggestions and auto-optimize layouts. Useful. But they are elements. ClickFunnels is the full architecture — plus a community of over one hundred thousand active funnel builders. For someone still learning what works, that ecosystem matters more than any single AI feature.
+      </div>
+
+      <div class="step__who">
+        <div class="step__who-label">Who needs this</div>
+        <p>Anyone who completed the OFA Challenge and is ready to build. Anyone running a business on word of mouth alone and ready to add a system. Anyone whose website looks fine but does not convert strangers into buyers.</p>
+      </div>
+
+      <div class="cta-wrap">
+        <a href="https://www.clickfunnels.com/signup-flow?aff=871a18d46078df01aea18864cf9bbd99f05c7670f95fab2878f995c8c56f5ec6" class="btn">Try ClickFunnels Free</a>
+      </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step" id="step3">
+      <div class="step__number">Step 3 — Scale Without Starting From Zero</div>
+      <img src="plr-funnel.png" alt="PLR Funnels" class="product-logo" />
+      <h3>PLR Funnels — 52 Systems, Already Built, Ready to Deploy</h3>
+
+      <p>Most people's bottleneck is not strategy. It is not even software.</p>
+      <p>It is speed.</p>
+      <p>Writing persuasive copy takes months to learn. Building lead magnets, email sequences, and checkout flows from scratch takes weeks. Doing all of this while running a real business is not realistic for most people.</p>
+      <p>PLR Funnels shortcut that bottleneck.</p>
+      <p>52 pre-built funnel systems. Each one includes a finished product, sales letter, upsell sequence, email campaign, and ad creative. Private Label Rights means you put your name on it and launch.</p>
+      <p>You learn by doing — by deploying real assets, watching what converts, and building your own understanding through contact with real results. Not theory. Not another course to bookmark and never finish.</p>
+
+      <div class="step__who">
+        <div class="step__who-label">Who needs this</div>
+        <p>Founders who want to move fast. Anyone who understands funnels conceptually but does not have weeks to build every asset. Business owners ready to add a digital revenue stream without a six-month build phase.</p>
+      </div>
+
+      <div class="cta-wrap">
+        <a href="https://www.plrfunnels.com/plr?aff=871a18d46078df01aea18864cf9bbd99f05c7670f95fab2878f995c8c56f5ec6" class="btn">Get 52 Ready-to-Launch Funnels</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     FAQ
+══════════════════════════════════════════════ -->
+<section class="faq">
+  <div class="wrap">
+    <h2>Real Questions. Straight Answers.</h2>
+
+    <ul class="faq__list">
+
+      <li class="faq__item">
+        <div class="faq__q">Do I need all three or can I start with one?</div>
+        <p class="faq__a">Start with the One Funnel Away Challenge if you have never launched an online offer or if previous attempts did not convert. Start with ClickFunnels directly if you already understand funnel structure and just need the platform. PLR Funnels works best once ClickFunnels is set up — that is where you deploy and customize the pre-built assets. The order matters.</p>
+      </li>
+
+      <li class="faq__item">
+        <div class="faq__q">Is ClickFunnels worth it for a small business in 2025?</div>
+        <p class="faq__a">ClickFunnels is worth it for any small business that sells online — products, services, or digital offers. It replaces separate subscriptions for landing pages, email marketing, checkout software, and membership hosting. For a business not yet generating consistent online revenue, the monthly cost requires a real commitment to launch a first funnel. For a business already selling — even primarily offline — a single converting funnel typically covers the subscription within the first month.</p>
+      </li>
+
+      <li class="faq__item">
+        <div class="faq__q">How is ClickFunnels different from AI funnel builders in 2025?</div>
+        <p class="faq__a">AI funnel tools generate copy suggestions, optimize layout variants, and automate split testing. They are useful additions. ClickFunnels is the complete infrastructure — page builder, email automation, checkout, upsells, and affiliate management in one system. The practical difference is that AI tools improve individual elements while ClickFunnels provides the full architecture. Most serious funnel builders use ClickFunnels as the foundation and layer AI tools on top for copy and optimization.</p>
+      </li>
+
+      <li class="faq__item">
+        <div class="faq__q">What exactly is the One Funnel Away Challenge?</div>
+        <p class="faq__a">The One Funnel Away Challenge is a 30-day training program from Russell Brunson and the ClickFunnels coaching team. Each day has a mission-based lesson focused on building and launching a real sales funnel. It includes live coaching, structured daily missions, and a group community of founders building at the same time. It is designed for founders with no prior online marketing experience and for established business owners who have not yet built a funnel that converts strangers into customers.</p>
+      </li>
+
+      <li class="faq__item">
+        <div class="faq__q">What are PLR Funnels and are they a real strategy?</div>
+        <p class="faq__a">PLR stands for Private Label Rights. PLR Funnels are pre-built marketing systems — sales pages, digital products, email sequences, and ad creatives — that you license and publish under your own brand. This is a legitimate and widely used strategy in online marketing. Quality varies significantly by provider. The funnels referenced here are built specifically for ClickFunnels deployment and include finished assets, not empty templates.</p>
+      </li>
+
+      <li class="faq__item">
+        <div class="faq__q">Can these tools work for a business in Europe or the DACH region?</div>
+        <p class="faq__a">Yes. ClickFunnels, the One Funnel Away Challenge, and PLR Funnels work globally. ClickFunnels includes GDPR compliance settings, custom payment processor support, and multilingual page builds. All core content is in English, which is standard in the international digital marketing space. Founders in the DACH region actively use the full ClickFunnels ecosystem for German-language funnels targeting local markets.</p>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     AUTHOR BLOCK
+══════════════════════════════════════════════ -->
+<section class="author">
+  <div class="wrap">
+    <div class="author__inner">
+
+      <div class="author__avatar">
+        <img src="star-icon.png" alt="" style="width:100%;height:100%;object-fit:cover;filter:invert(1);" />
+      </div>
+
+      <div class="author__content">
+        <div class="author__name">Written by Eliza</div>
+        <p class="author__bio">Entrepreneur based in Vienna. Running a marketing agency, a podcast — FounderDose — and an education platform for founders who want systems, not just more hustle.</p>
+        <div class="author__updated">Last updated: 2026</div>
+      </div>
+
+    </div>
+
+    <div class="author__cta">
+      <a href="https://www.elizaxis.com/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">Visit Official Site</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════ -->
+<footer>
+  <div class="wrap">
+    <p class="footer__disclaimer">This page contains affiliate links. If you purchase through these links, a commission may be earned at no extra cost to you. Only tools personally used or evaluated are recommended here.</p>
+    <div class="footer__links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Earnings Disclaimer</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    var t = document.querySelector(a.getAttribute('href'));
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+  });
+});
+
+document.querySelectorAll('.faq__q').forEach(function(q) {
+  q.addEventListener('click', function() {
+    var item = q.closest('.faq__item');
+    var isOpen = item.classList.contains('is-open');
+    document.querySelectorAll('.faq__item').forEach(function(i) { i.classList.remove('is-open'); });
+    if (!isOpen) item.classList.add('is-open');
+  });
+});
+</script>
+
+</body>
+</html>
